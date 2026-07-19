@@ -4,7 +4,7 @@ local messages = {
     "you aRe Too Small Bro",
     "LETS USE BIG LIGHT",
     "BIG LIGHT BY MONK",
-    "", -- Added right below -pd
+    "-r6", -- Added right below -pd
     " "
 }
 
